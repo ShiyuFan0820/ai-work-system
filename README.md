@@ -1,0 +1,139 @@
+# My AI Work System
+
+How I run my day-to-day work with AI: one place to give out work, one place to keep records, and one knowledge base method that my AI follows, so everything gets better over time.
+
+This repo explains the whole system. The two main parts have their own repos:
+- **[SessionHub](https://github.com/ShiyuFan0820/sessionhub)**: a group chat for my Claude Code sessions. This is where work gets done.
+- **[AI Workbench](https://github.com/ShiyuFan0820/ai-workbench)**: a dashboard of my work areas, projects, tasks and growth that AI keeps up to date. This is where work is recorded and followed up.
+
+![How the parts connect](docs/img/connections.png)
+
+## Before you start
+
+- You need an AI subscription: Claude (with Claude Code) for SessionHub; Claude, ChatGPT or similar for the workbench.
+- Everything runs on your own computer by default; your Mac has to be on. Phone and cloud access are optional (see each repo).
+- You can use either part on its own. Using both together is what this repo describes.
+
+## The problem
+
+Working with AI every day, I kept losing track in three places:
+1. **Doing**: many Claude Code sessions at once, and no clear signal when one finishes or needs me.
+2. **Remembering**: results, files and follow-ups scattered across folders and chats; reports written by hand.
+3. **Improving**: correcting the AI on the same thing again and again, because nothing remembered the correction.
+
+## The three parts
+
+| Part | Job | Where |
+|---|---|---|
+| SessionHub | Give out work, see progress, reply and approve | [SessionHub repo](https://github.com/ShiyuFan0820/sessionhub) |
+| AI Workbench | Keep records, remind follow-ups, write reports | [AI Workbench repo](https://github.com/ShiyuFan0820/ai-workbench) |
+| Knowledge base method | A handover document you give your own AI, telling it how to build and look after your knowledge base: a shared handbook, a roster, and each session agent's rules learnt from your corrections | [`HANDOVER.md`](HANDOVER.md) in this repo |
+
+Plus **scheduled tasks** in my AI assistant that run on their own: a morning check, an evening log, weekly and monthly reviews.
+
+## How they work together
+
+1. **Morning**: a scheduled task reads the workbench and posts today's to-dos into the SessionHub group.
+2. **During the day**: I give tasks in SessionHub; each session agent works in its own Claude Code session and reports back. Results and files are saved into the workbench.
+3. **When I correct something**: following the handover document, the AI writes the correction into that session agent's rules, so the next task starts with it.
+4. **Evening**: a scheduled task asks what I did; the AI writes it into the workbench and updates follow-ups.
+5. **Friday and month end**: weekly and monthly reviews are generated from the workbench and posted to the group.
+
+## How it is managed in one place
+
+- **One handbook for everyone** (set up by your AI from `HANDOVER.md`): a shared handbook (how to write, what never to do, how to report) that every session agent and scheduled task reads first.
+- **Each session agent has its own memory**: `rules.md` (current rules) and `corrections.md` (my original words, never deleted).
+- **One roster**: the list of session agents and scheduled tasks, what each does and where its rules live.
+- **One record**: everything that happens ends up in the workbench, so any session can pick up where another left off.
+
+## A day with the system
+
+Morning: the workbench shows what is due today.
+![Morning](docs/img/day-02-home.png)
+
+During the day: give a task in SessionHub with one line.
+![Assign](docs/img/day-02-assign.png)
+
+A task needs you: it turns red and is counted at the top.
+![Waiting](docs/img/day-04-waiting.png)
+
+A session asks for a permission: approve it from the same window.
+![Approve](docs/img/day-10-approve.png)
+
+Evening: your reply to the daily question becomes the log.
+![Evening log](docs/img/day-08-report.png)
+
+Friday: the weekly summary arrives in the group.
+![Weekly summary](docs/img/day-10b-scheduled.png)
+
+## Getting started
+
+1. New to it? Start with **SessionHub**: install it, give `@G` your first task.
+2. Add the **AI Workbench** when you want records and reminders.
+3. Give [`HANDOVER.md`](HANDOVER.md) to your AI and say: "Set up my knowledge base following this document." It creates the handbook, roster and rule files for you, and keeps them up to date from then on. Nothing to download.
+
+## Privacy
+
+Everything runs on your own computer unless you choose the cloud options.
+
+**All screenshots, names, clients, tasks and data shown in this README are made up for demonstration. They are not real people, clients or work.**
+
+---
+
+# My AI Work System（我的 AI 工作体系）
+
+我每天怎么用 AI 工作：一个地方派活，一个地方记录，一份交给 AI 的知识库管理方法让一切越用越好。
+
+这个仓库介绍整套体系。两个主要部分各有自己的仓库：
+- **SessionHub**：Claude Code 会话的群聊，活在这里干。
+- **AI 工作台**：由 AI 维护的工作类别、项目、任务和成长看板，记录和跟进在这里。
+
+## 开始之前
+
+- 需要 AI 订阅：SessionHub 要 Claude（带 Claude Code）；工作台用 Claude、ChatGPT 等都可以。
+- 默认全部在自己电脑上运行，Mac 要开着；手机和云端是可选的（见各自仓库）。
+- 两部分都能单独用；这个仓库讲的是两者一起用。
+
+## 要解决的问题
+
+每天用 AI 工作，我总在三个地方丢东西：
+1. **做事**：同时开很多 Claude Code 会话，做完或要我介入时没有明显提醒。
+2. **记事**：成果、文件和要跟进的事散在各个文件夹和对话里，报告靠手写。
+3. **改进**：同一件事反复纠正 AI，因为没有地方记住这次纠正。
+
+## 三个部分
+
+| 部分 | 负责什么 | 在哪 |
+|---|---|---|
+| SessionHub | 派活、看进度、回复和批准 | SessionHub 仓库 |
+| AI 工作台 | 记录、提醒跟进、写报告 | AI 工作台仓库 |
+| 知识库管理方法 | 一份交给你自己的 AI 的交接文档，告诉它怎么建、怎么管理你的知识库：共用手册、名录、每个 session agent 从你的纠正里学到的规则 | 本仓库 `HANDOVER.md` |
+
+另外还有 AI 助手里**自己运行的定时任务**：早间提醒、晚间记录、周复盘、月复盘。
+
+## 怎么串起来
+
+1. **早上**：定时任务读工作台，把今天要做的事发到 SessionHub 群里。
+2. **白天**：我在 SessionHub 里派活，每个 session agent 在自己的 Claude Code 会话里干活、回群汇报；成果和文件记进工作台。
+3. **我纠正时**：AI 按交接文档，把这次纠正写进那个 session agent 的规则，下次开工就带着。
+4. **晚上**：定时任务问我今天做了什么，AI 写进工作台、更新要跟进的事。
+5. **周五和月底**：根据工作台生成周复盘、月复盘，发到群里。
+
+## 怎么统一管理
+
+- **一本大家共用的手册**（由你的 AI 按 `HANDOVER.md` 建好）：怎么写、什么绝对不做、怎么汇报，每个 session agent 和定时任务开工前都先读。
+- **每个 session agent 有自己的记忆**：`rules.md`（现行规则）和 `corrections.md`（我的原话，只追加不删）。
+- **一份名录**：所有 session agent 和定时任务，各做什么、规则放在哪。
+- **一份记录**：发生的一切最后都进工作台，任何会话都能接着另一个会话的进度做。
+
+## 开始使用
+
+1. 刚接触：先装 **SessionHub**，给 `@G` 派第一个活。
+2. 需要记录和提醒时，再加上 **AI 工作台**。
+3. 把 `HANDOVER.md` 交给你的 AI，说「按这份文档帮我把知识库建起来」。它会建好手册、名录和规则文件，之后一直帮你维护。不需要下载任何东西。
+
+## 隐私
+
+除非选择云端方案，全部在自己电脑上运行。
+
+**本 README 里出现的所有截图、人名、客户、任务和数据都是为了演示虚构的，不是真实的人、客户或工作内容。**
