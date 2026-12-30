@@ -33,7 +33,7 @@ Working with AI every day, I kept losing track in three places:
 
 Plus **scheduled tasks** in my AI assistant that run on their own: a morning check, an evening log, weekly and monthly reviews, and a **monthly self-review** where the team suggests how to improve itself.
 
-## What makes it work
+## How the parts work together
 
 - **Each part does one job, and they feed each other.** SessionHub is where work happens, the workbench remembers it, and the handover document makes the AI better at it. Results flow from one to the next without copying by hand.
 - **Say it once.** A correction becomes a rule in that session agent's file, so you do not repeat yourself next week.
@@ -103,13 +103,13 @@ Everything runs on your own computer unless you choose the cloud options.
 
 # My AI Work System（我的 AI 工作体系）
 
-[English](#en) | **中文**
+[English](#en) | <strong>中文</strong>
 
 我每天怎么用 AI 工作：一个地方派活，一个地方记录，一份交给 AI 的知识库管理方法让一切越用越好。
 
 这个仓库介绍整套体系。两个主要部分各有自己的仓库：
-- **SessionHub**：Claude Code 会话的群聊，活在这里干。
-- **AI 工作台**：由 AI 维护的工作类别、项目、任务和成长看板，记录和跟进在这里。
+- <strong>SessionHub</strong>：Claude Code 会话的群聊，活在这里干。
+- <strong>AI 工作台</strong>：由 AI 维护的工作类别、项目、任务和成长看板，记录和跟进在这里。
 
 ![各部分怎么连起来](docs/img/zh/connections.png)
 
@@ -122,9 +122,9 @@ Everything runs on your own computer unless you choose the cloud options.
 ## 要解决的问题
 
 每天用 AI 工作，我总在三个地方丢东西：
-1. **做事**：同时开很多 Claude Code 会话，做完或要我介入时没有明显提醒。
-2. **记事**：成果、文件和要跟进的事散在各个文件夹和对话里，报告靠手写。
-3. **改进**：同一件事反复纠正 AI，因为没有地方记住这次纠正。
+1. <strong>做事</strong>：同时开很多 Claude Code 会话，做完或要我介入时没有明显提醒。
+2. <strong>记事</strong>：成果、文件和要跟进的事散在各个文件夹和对话里，报告靠手写。
+3. <strong>改进</strong>：同一件事反复纠正 AI，因为没有地方记住这次纠正。
 
 ## 三个部分
 
@@ -134,39 +134,39 @@ Everything runs on your own computer unless you choose the cloud options.
 | AI 工作台 | 记录、提醒跟进、写报告 | AI 工作台仓库 |
 | 知识库管理方法 | 一份交给你自己的 AI 的交接文档，告诉它怎么建、怎么管理你的知识库：共用手册、名录、每个 session agent 从你的纠正里学到的规则 | 本仓库 `HANDOVER.md` |
 
-另外还有 AI 助手里**自己运行的定时任务**：早间提醒、晚间记录、周复盘、月复盘，以及**每月自我迭代总结**：整个团队自己提出可以怎么优化、怎么升级。
+另外还有 AI 助手里<strong>自己运行的定时任务</strong>：早间提醒、晚间记录、周复盘、月复盘，以及<strong>每月自我迭代总结</strong>：整个团队自己提出可以怎么优化、怎么升级。
 
-## 巧妙在哪
+## 几个部分怎么配合
 
-- **每部分只做一件事，又互相喂数据。** SessionHub 干活，工作台记住，交接文档让 AI 越做越好。成果从一处流到下一处，不用手动搬。
-- **说一次就够。** 一次纠正变成那个 session agent 文件里的一条规则，下周不用再说一遍。
-- **它会自己升级，但开关在你手里。** 每个月团队自己提出改进建议，你不点编号，什么都不会变。
-- **用的都是你已有的东西。** 你的 AI 订阅、纯文本文件、你自己的电脑。不用注册新平台，也不会被锁住。
+- <strong>每部分只做一件事，又互相喂数据。</strong> SessionHub 干活，工作台记住，交接文档让 AI 越做越好。成果从一处流到下一处，不用手动搬。
+- <strong>说一次就够。</strong> 一次纠正变成那个 session agent 文件里的一条规则，下周不用再说一遍。
+- <strong>它会自己升级，但开关在你手里。</strong> 每个月团队自己提出改进建议，你不点编号，什么都不会变。
+- <strong>用的都是你已有的东西。</strong> 你的 AI 订阅、纯文本文件、你自己的电脑。不用注册新平台，也不会被锁住。
 
 ## 怎么串起来
 
-1. **早上**：定时任务读工作台，把今天要做的事发到 SessionHub 群里。
-2. **白天**：我在 SessionHub 里派活，每个 session agent 在自己的 Claude Code 会话里干活、回群汇报；成果和文件记进工作台。
-3. **我纠正时**：AI 按交接文档，把这次纠正写进那个 session agent 的规则，下次开工就带着。
-4. **晚上**：定时任务问我今天做了什么，AI 写进工作台、更新要跟进的事。
-5. **周五和月底**：根据工作台生成周复盘、月复盘，发到群里。
-6. **每月一次，团队给自己做总结**：见下一节。
+1. <strong>早上</strong>：定时任务读工作台，把今天要做的事发到 SessionHub 群里。
+2. <strong>白天</strong>：我在 SessionHub 里派活，每个 session agent 在自己的 Claude Code 会话里干活、回群汇报；成果和文件记进工作台。
+3. <strong>我纠正时</strong>：AI 按交接文档，把这次纠正写进那个 session agent 的规则，下次开工就带着。
+4. <strong>晚上</strong>：定时任务问我今天做了什么，AI 写进工作台、更新要跟进的事。
+5. <strong>周五和月底</strong>：根据工作台生成周复盘、月复盘，发到群里。
+6. <strong>每月一次，团队给自己做总结</strong>：见下一节。
 
 ## 每月自我迭代
 
 纠正只能一次改一个错。每个月，体系还会退一步，自己提出怎么升级：
 
-1. **每个 session agent 总结自己这个月**：哪里进步了、哪里还在反复错、哪些规则过时或重复。规则整理一遍，几行总结记进它的 `changelog.md`。
-2. **整个团队的月度总结**：读这个月的任务、纠正和用量，写出一份建议清单：哪些规则要改、哪些步骤可以自动化、要不要新建、合并或撤掉 session agent，SessionHub 和工作台还能怎么改，包括我自己没提到的。
-3. **清单发到群里等我定。** 不会自己改。我回编号（比如「做 1、3、4」），同意的升级一次做完。
-4. **下个月先核对上个月的升级**：哪些有用，哪些要改或撤回。
+1. <strong>每个 session agent 总结自己这个月</strong>：哪里进步了、哪里还在反复错、哪些规则过时或重复。规则整理一遍，几行总结记进它的 `changelog.md`。
+2. <strong>整个团队的月度总结</strong>：读这个月的任务、纠正和用量，写出一份建议清单：哪些规则要改、哪些步骤可以自动化、要不要新建、合并或撤掉 session agent，SessionHub 和工作台还能怎么改，包括我自己没提到的。
+3. <strong>清单发到群里等我定。</strong> 不会自己改。我回编号（比如「做 1、3、4」），同意的升级一次做完。
+4. <strong>下个月先核对上个月的升级</strong>：哪些有用，哪些要改或撤回。
 
 ## 怎么统一管理
 
-- **一本大家共用的手册**（由你的 AI 按 `HANDOVER.md` 建好）：怎么写、什么绝对不做、怎么汇报，每个 session agent 和定时任务开工前都先读。
-- **每个 session agent 有自己的记忆**：`rules.md`（现行规则）和 `corrections.md`（我的原话，只追加不删）。
-- **一份名录**：所有 session agent 和定时任务，各做什么、规则放在哪。
-- **一份记录**：发生的一切最后都进工作台，任何会话都能接着另一个会话的进度做。
+- <strong>一本大家共用的手册</strong>（由你的 AI 按 `HANDOVER.md` 建好）：怎么写、什么绝对不做、怎么汇报，每个 session agent 和定时任务开工前都先读。
+- <strong>每个 session agent 有自己的记忆</strong>：`rules.md`（现行规则）和 `corrections.md`（我的原话，只追加不删）。
+- <strong>一份名录</strong>：所有 session agent 和定时任务，各做什么、规则放在哪。
+- <strong>一份记录</strong>：发生的一切最后都进工作台，任何会话都能接着另一个会话的进度做。
 
 ## 用这套体系的一天
 
@@ -190,12 +190,12 @@ Everything runs on your own computer unless you choose the cloud options.
 
 ## 开始使用
 
-1. 刚接触：先装 **SessionHub**，给 `@G` 派第一个活。
-2. 需要记录和提醒时，再加上 **AI 工作台**。
+1. 刚接触：先装 <strong>SessionHub</strong>，给 `@G` 派第一个活。
+2. 需要记录和提醒时，再加上 <strong>AI 工作台</strong>。
 3. 把 `HANDOVER.md` 交给你的 AI，说「按这份文档帮我把知识库建起来」。它会建好手册、名录和规则文件，之后一直帮你维护。不需要下载任何东西。
 
 ## 隐私
 
 除非选择云端方案，全部在自己电脑上运行。
 
-**本 README 里出现的所有截图、人名、客户、任务和数据都是为了演示虚构的，不是真实的人、客户或工作内容。**
+<strong>本 README 里出现的所有截图、人名、客户、任务和数据都是为了演示虚构的，不是真实的人、客户或工作内容。</strong>
