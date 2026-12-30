@@ -81,13 +81,6 @@ Corrections fix one mistake at a time. Once a month, the system also steps back 
 
 ## How the parts work together
 
-- **Each part does one job, and they feed each other.** SessionHub is where work happens, the workbench remembers it, and the handover document makes the AI better at it. Results flow from one to the next without copying by hand.
-- **Say it once.** A correction becomes a rule in that session agent's file, so you do not repeat yourself next week.
-- **It upgrades itself, but you hold the switch.** Every month the team proposes its own improvements; nothing changes until you pick the numbers.
-- **Built on what you already have.** Your AI subscription, plain text files and your own computer. No new platform to sign up for, nothing locked in.
-
-## How they work together
-
 1. **Morning**: a scheduled task reads the workbench and posts today's to-dos into the SessionHub group.
 2. **During the day**: I give tasks in SessionHub; each session agent works in its own Claude Code session and reports back. Results and files are saved into the workbench.
 3. **When I correct something**: following the handover document, the AI writes the correction into that session agent's rules, so the next task starts with it.
@@ -218,13 +211,6 @@ Everything runs on your own computer unless you choose the cloud options.
 
 - <strong>有上限。</strong> 共用手册不超过一页半，每个 session agent 每次必读的规则不超过 30 条。很少用到的细节挪到单独的文件，用到时再读。
 - <strong>永远是最新版。</strong> 过时的规则直接改或删，不堆积。只有 `corrections.md` 留历史（每月一个文件），所以每条规则都能追到你说过的原话。
-
-## 几个部分怎么配合
-
-- <strong>每部分只做一件事，又互相喂数据。</strong> SessionHub 干活，工作台记住，交接文档让 AI 越做越好。成果从一处流到下一处，不用手动搬。
-- <strong>说一次就够。</strong> 一次纠正变成那个 session agent 文件里的一条规则，下周不用再说一遍。
-- <strong>它会自己升级，但开关在你手里。</strong> 每个月团队自己提出改进建议，你不点编号，什么都不会变。
-- <strong>用的都是你已有的东西。</strong> 你的 AI 订阅、纯文本文件、你自己的电脑。不用注册新平台，也不会被锁住。
 
 ## 怎么串起来
 
