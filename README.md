@@ -13,7 +13,7 @@ This repo explains the whole system. The two main parts have their own repos:
 ## Before you start
 
 - You need an AI subscription: Claude (with Claude Code) for SessionHub; Claude, ChatGPT or similar for the workbench.
-- Everything runs on your own computer by default; your Mac has to be on. Phone and cloud access are optional (see each repo).
+- Everything runs on your own computer by default, so it has to be on (SessionHub needs a Mac). Phone and cloud access are optional (see each repo).
 - You can use either part on its own. Using both together is what this repo describes.
 
 ## The problem
@@ -33,11 +33,11 @@ The third one is what makes the biggest difference over time, so it has [its own
 | AI Workbench | Keep records, remind follow-ups, write reports | [AI Workbench repo](https://github.com/ShiyuFan0820/ai-workbench) |
 | Knowledge base method | A handover document you give your own AI, telling it how to build and look after your knowledge base: a shared handbook, a roster, and each session agent's rules learnt from your corrections | [`HANDOVER.md`](HANDOVER.md) in this repo |
 
-Plus **scheduled tasks** in my AI assistant that run on their own: a morning check, an evening log, weekly and monthly reviews, and a **monthly self-review** where the team suggests how to improve itself.
+Plus **scheduled tasks** in my AI assistant that run on their own: a morning check, a daily log, weekly and monthly reviews, and a **monthly self-review** where the team suggests how to improve itself.
 
 ## How it gets better the more you use it
 
-This is the part that matters most. The system does not stay the way you set it up: every part learns from use, at three speeds. You never write a rule yourself. You only correct and approve, and the AI keeps the knowledge base up to date.
+This is the core of the system. The system does not stay the way you set it up: every part learns from use, at three speeds. You never write a rule yourself. You only correct and approve, and the AI keeps the knowledge base up to date.
 
 ![How it gets better the more you use it](docs/img/gets-better.png)
 
@@ -60,7 +60,7 @@ This is the part that matters most. The system does not stay the way you set it 
 Corrections fix one mistake at a time. Once a month, the system also steps back and suggests how to upgrade itself:
 
 1. **Each session agent reviews its own month**: what it got better at, what it still gets wrong, and which rules are out of date or repeat each other. The rules are tidied and a short note goes into its `changelog.md`.
-2. **A monthly review of the whole team** reads that month's tasks, corrections and usage, and writes a list of proposals: rules to change, steps to automate, session agents to add, merge or retire, and improvements to SessionHub and the workbench, including ones I never mentioned. Each comes with the evidence and how we will know it helped.
+2. **A monthly review of the whole team** reads that month's tasks, corrections and usage, and writes a list of proposals: rules to change, steps to automate, session agents to add, merge or retire, and improvements to SessionHub and the workbench, including ones I never mentioned. Each comes with the evidence and how to tell whether it helped.
 3. **The list is posted to the group and waits for me.** Nothing changes on its own. I reply with the numbers I agree with ("do 1, 3 and 4"), and the approved upgrades are done in one go.
 4. **Next month starts by checking last month's upgrades**: which ones helped, and which should be changed or undone.
 
@@ -90,10 +90,10 @@ Corrections fix one mistake at a time. Once a month, the system also steps back 
 
 ## How it is managed in one place
 
-- **One handbook for everyone** (set up by your AI from `HANDOVER.md`): a shared handbook (how to write, what never to do, how to report) that every session agent and scheduled task reads first.
-- **Each session agent has its own memory**: `rules.md` (current rules) and `corrections.md` (my original words, never deleted).
+- **One shared handbook** (set up by your AI from `HANDOVER.md`): how to write, what never to do and how to report. Every session agent and scheduled task reads it first.
+- **Each session agent has its own memory**: `rules.md` (current rules), `corrections.md` (my exact words, never deleted), `lessons.md` and `changelog.md`.
 - **One roster**: the list of session agents and scheduled tasks, what each does and where its rules live.
-- **One record**: everything that happens ends up in the workbench, so any session can pick up where another left off.
+- **One record**: all results and records end up in the workbench, so any session can pick up where another left off.
 
 ## A day with the system
 
@@ -117,7 +117,7 @@ Friday: the weekly summary arrives in the group.
 
 ## Getting started
 
-1. New to it? Start with **SessionHub**: install it, give `@G` your first task.
+1. New to it? Start with **SessionHub**: install it and give `@G` your first task.
 2. Add the **AI Workbench** when you want records and reminders.
 3. Give [`HANDOVER.md`](HANDOVER.md) to your AI and say: "Set up my knowledge base following this document." It creates the handbook, roster and rule files for you, and keeps them up to date from then on. Nothing to download.
 
@@ -146,7 +146,7 @@ Everything runs on your own computer unless you choose the cloud options.
 ## 开始之前
 
 - 需要 AI 订阅：SessionHub 要 Claude（带 Claude Code）；工作台用 Claude、ChatGPT 等都可以。
-- 默认全部在自己电脑上运行，Mac 要开着；手机和云端是可选的（见各自仓库）。
+- 默认全部在自己电脑上运行，电脑要开着（SessionHub 需要 Mac）；手机和云端是可选的（见各自仓库）。
 - 两部分都能单独用；这个仓库讲的是两者一起用。
 
 ## 要解决的问题
@@ -164,20 +164,20 @@ Everything runs on your own computer unless you choose the cloud options.
 |---|---|---|
 | SessionHub | 派活、看进度、回复和批准 | [SessionHub 仓库](https://github.com/ShiyuFan0820/sessionhub#zh) |
 | AI 工作台 | 记录、提醒跟进、写报告 | [AI 工作台仓库](https://github.com/ShiyuFan0820/ai-workbench#zh) |
-| 知识库管理方法 | 一份交给你自己的 AI 的交接文档，告诉它怎么建、怎么管理你的知识库：共用手册、名录、每个 session agent 从你的纠正里学到的规则 | 本仓库 `HANDOVER.md` |
+| 知识库管理方法 | 一份交给你自己的 AI 的交接文档，告诉它怎么建、怎么管理你的知识库：共用手册、名录、每个 session agent 从你的纠正里学到的规则 | 本仓库 [`HANDOVER.md`](HANDOVER.md) |
 
-另外还有 AI 助手里<strong>自己运行的定时任务</strong>：早间提醒、晚间记录、周复盘、月复盘，以及<strong>每月自我迭代总结</strong>：整个团队自己提出可以怎么优化、怎么升级。
+另外还有 AI 助手里<strong>自己运行的定时任务</strong>：早间提醒、每日记录、周复盘、月复盘，以及<strong>每月自我迭代总结</strong>：整个团队自己提出可以怎么优化、怎么升级。
 
 ## 越用越好用：每个部分怎么自己升级
 
-这是整套体系最值得说的地方：它不会停在你搭好的那一天，每个部分都会在使用中自己变好，而且有三个快慢不同的循环。规则不用你自己写，你只管纠正和批准，知识库由 AI 自己维护。
+这是整套体系的核心：它不会停在你搭好的那一天，每个部分都会在使用中自己变好，而且有三个快慢不同的循环。规则不用你自己写，你只管纠正和批准，知识库由 AI 自己维护。
 
 ![越用越好用](docs/img/zh/gets-better.png)
 
 ### 每个任务：交给你之前先查一遍
 
 - <strong>自查。</strong> 交付之前，session agent 按共用的交付自查清单逐条过（没有截断、没有编造、每个按钮都点过等），回报最后写「自查 N 条过，没查的：…」。哪些没验证过，你一眼就知道。
-- <strong>独立检查。</strong> 干活的 session agent 做完，由一个没参与的检查员 session agent 站在用户角度再查一遍。检查员只报问题，改由干活的那个来改。
+- <strong>独立检查。</strong> 干活的 session agent 做完，由一个没参与的检查员 session agent 站在用户角度再查一遍。检查员只报问题，由干活的 session agent 来改。
 - <strong>卡住了就记一条经验。</strong> 任务返工了，session agent 记一行：卡在哪、怎么解决的、下次先做什么。顺利的不记，所以经验簿一直很短。
 
 ### 每次纠正：说一次就够
@@ -207,7 +207,7 @@ Everything runs on your own computer unless you choose the cloud options.
 | 定时任务（早间提醒、复盘） | 每个任务自己的 `rules.md` | 你对它们发出内容的纠正，比如「早间提醒漏了这件」 |
 | SessionHub 和工作台 | 工具本身 | 各仓库记下的问题清单；月度总结提出修复和新功能 |
 
-### 越长越精简
+### 规则不会越堆越多
 
 - <strong>有上限。</strong> 共用手册不超过一页半，每个 session agent 每次必读的规则不超过 30 条。很少用到的细节挪到单独的文件，用到时再读。
 - <strong>永远是最新版。</strong> 过时的规则直接改或删，不堆积。只有 `corrections.md` 留历史（每月一个文件），所以每条规则都能追到你说过的原话。
@@ -224,9 +224,9 @@ Everything runs on your own computer unless you choose the cloud options.
 ## 怎么统一管理
 
 - <strong>一本大家共用的手册</strong>（由你的 AI 按 `HANDOVER.md` 建好）：怎么写、什么绝对不做、怎么汇报，每个 session agent 和定时任务开工前都先读。
-- <strong>每个 session agent 有自己的记忆</strong>：`rules.md`（现行规则）和 `corrections.md`（我的原话，只追加不删）。
+- <strong>每个 session agent 有自己的记忆</strong>：`rules.md`（现行规则）、`corrections.md`（我的原话，只追加不删）、`lessons.md` 和 `changelog.md`。
 - <strong>一份名录</strong>：所有 session agent 和定时任务，各做什么、规则放在哪。
-- <strong>一份记录</strong>：发生的一切最后都进工作台，任何会话都能接着另一个会话的进度做。
+- <strong>一份记录</strong>：所有成果和记录最后都进工作台，任何会话都能接着另一个会话的进度做。
 
 ## 用这套体系的一天
 
@@ -236,7 +236,7 @@ Everything runs on your own computer unless you choose the cloud options.
 白天：在 SessionHub 里一句话派活。
 ![派活](docs/img/zh/day-02-assign.png)
 
-有任务要你处理：变红，顶部计数。
+有任务要你处理：它会变红，顶部的数字加一。
 ![等你回复](docs/img/zh/day-04-waiting.png)
 
 会话要权限：在同一个窗口里批准。
@@ -250,12 +250,12 @@ Everything runs on your own computer unless you choose the cloud options.
 
 ## 开始使用
 
-1. 刚接触：先装 <strong>SessionHub</strong>，给 `@G` 派第一个活。
+1. 刚开始用：先装 <strong>SessionHub</strong>，给 `@G` 派第一个活。
 2. 需要记录和提醒时，再加上 <strong>AI 工作台</strong>。
 3. 把 `HANDOVER.md` 交给你的 AI，说「按这份文档帮我把知识库建起来」。它会建好手册、名录和规则文件，之后一直帮你维护。不需要下载任何东西。
 
 ## 隐私
 
-除非选择云端方案，全部在自己电脑上运行。
+默认全部在你自己的电脑上运行；选了云端方案，记录放在你自己的私有仓库里。
 
 <strong>本 README 里出现的所有截图、人名、客户、任务和数据都是为了演示虚构的，不是真实的人、客户或工作内容。</strong>
