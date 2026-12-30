@@ -31,6 +31,13 @@ Working with AI every day, I kept losing track in three places:
 
 Plus **scheduled tasks** in my AI assistant that run on their own: a morning check, an evening log, weekly and monthly reviews, and a **monthly self-review** where the team suggests how to improve itself.
 
+## What makes it work
+
+- **Each part does one job, and they feed each other.** SessionHub is where work happens, the workbench remembers it, and the handover document makes the AI better at it. Results flow from one to the next without copying by hand.
+- **Say it once.** A correction becomes a rule in that session agent's file, so you do not repeat yourself next week.
+- **It upgrades itself, but you hold the switch.** Every month the team proposes its own improvements; nothing changes until you pick the numbers.
+- **Built on what you already have.** Your AI subscription, plain text files and your own computer. No new platform to sign up for, nothing locked in.
+
 ## How they work together
 
 1. **Morning**: a scheduled task reads the workbench and posts today's to-dos into the SessionHub group.
@@ -122,6 +129,13 @@ Everything runs on your own computer unless you choose the cloud options.
 | 知识库管理方法 | 一份交给你自己的 AI 的交接文档，告诉它怎么建、怎么管理你的知识库：共用手册、名录、每个 session agent 从你的纠正里学到的规则 | 本仓库 `HANDOVER.md` |
 
 另外还有 AI 助手里**自己运行的定时任务**：早间提醒、晚间记录、周复盘、月复盘，以及**每月自我迭代总结**：整个团队自己提出可以怎么优化、怎么升级。
+
+## 巧妙在哪
+
+- **每部分只做一件事，又互相喂数据。** SessionHub 干活，工作台记住，交接文档让 AI 越做越好。成果从一处流到下一处，不用手动搬。
+- **说一次就够。** 一次纠正变成那个 session agent 文件里的一条规则，下周不用再说一遍。
+- **它会自己升级，但开关在你手里。** 每个月团队自己提出改进建议，你不点编号，什么都不会变。
+- **用的都是你已有的东西。** 你的 AI 订阅、纯文本文件、你自己的电脑。不用注册新平台，也不会被锁住。
 
 ## 怎么串起来
 
