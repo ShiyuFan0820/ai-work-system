@@ -29,7 +29,7 @@ Working with AI every day, I kept losing track in three places:
 | AI Workbench | Keep records, remind follow-ups, write reports | [AI Workbench repo](https://github.com/ShiyuFan0820/ai-workbench) |
 | Knowledge base method | A handover document you give your own AI, telling it how to build and look after your knowledge base: a shared handbook, a roster, and each session agent's rules learnt from your corrections | [`HANDOVER.md`](HANDOVER.md) in this repo |
 
-Plus **scheduled tasks** in my AI assistant that run on their own: a morning check, an evening log, weekly and monthly reviews.
+Plus **scheduled tasks** in my AI assistant that run on their own: a morning check, an evening log, weekly and monthly reviews, and a **monthly self-review** where the team suggests how to improve itself.
 
 ## How they work together
 
@@ -38,6 +38,16 @@ Plus **scheduled tasks** in my AI assistant that run on their own: a morning che
 3. **When I correct something**: following the handover document, the AI writes the correction into that session agent's rules, so the next task starts with it.
 4. **Evening**: a scheduled task asks what I did; the AI writes it into the workbench and updates follow-ups.
 5. **Friday and month end**: weekly and monthly reviews are generated from the workbench and posted to the group.
+6. **Once a month, the team reviews itself**: see below.
+
+## Getting better every month
+
+Corrections fix one mistake at a time. Once a month, the system also steps back and suggests how to upgrade itself:
+
+1. **Each session agent reviews its own month**: what it got better at, what it still gets wrong, and which rules are out of date or repeat each other. The rules are tidied and a short note goes into its `changelog.md`.
+2. **A monthly review of the whole team** reads that month's tasks, corrections and usage, and writes a list of proposals: rules to change, steps to automate, session agents to add, merge or retire, and improvements to SessionHub and the workbench, including ones I never mentioned.
+3. **The list is posted to the group and waits for me.** Nothing changes on its own. I reply with the numbers I agree with ("do 1, 3 and 4"), and the approved upgrades are done in one go.
+4. **Next month starts by checking last month's upgrades**: which ones helped, and which should be changed or undone.
 
 ## How it is managed in one place
 
@@ -88,6 +98,8 @@ Everything runs on your own computer unless you choose the cloud options.
 - **SessionHub**：Claude Code 会话的群聊，活在这里干。
 - **AI 工作台**：由 AI 维护的工作类别、项目、任务和成长看板，记录和跟进在这里。
 
+![各部分怎么连起来](docs/img/connections.png)
+
 ## 开始之前
 
 - 需要 AI 订阅：SessionHub 要 Claude（带 Claude Code）；工作台用 Claude、ChatGPT 等都可以。
@@ -109,7 +121,7 @@ Everything runs on your own computer unless you choose the cloud options.
 | AI 工作台 | 记录、提醒跟进、写报告 | AI 工作台仓库 |
 | 知识库管理方法 | 一份交给你自己的 AI 的交接文档，告诉它怎么建、怎么管理你的知识库：共用手册、名录、每个 session agent 从你的纠正里学到的规则 | 本仓库 `HANDOVER.md` |
 
-另外还有 AI 助手里**自己运行的定时任务**：早间提醒、晚间记录、周复盘、月复盘。
+另外还有 AI 助手里**自己运行的定时任务**：早间提醒、晚间记录、周复盘、月复盘，以及**每月自我迭代总结**：整个团队自己提出可以怎么优化、怎么升级。
 
 ## 怎么串起来
 
@@ -118,6 +130,16 @@ Everything runs on your own computer unless you choose the cloud options.
 3. **我纠正时**：AI 按交接文档，把这次纠正写进那个 session agent 的规则，下次开工就带着。
 4. **晚上**：定时任务问我今天做了什么，AI 写进工作台、更新要跟进的事。
 5. **周五和月底**：根据工作台生成周复盘、月复盘，发到群里。
+6. **每月一次，团队给自己做总结**：见下一节。
+
+## 每月自我迭代
+
+纠正只能一次改一个错。每个月，体系还会退一步，自己提出怎么升级：
+
+1. **每个 session agent 总结自己这个月**：哪里进步了、哪里还在反复错、哪些规则过时或重复。规则整理一遍，几行总结记进它的 `changelog.md`。
+2. **整个团队的月度总结**：读这个月的任务、纠正和用量，写出一份建议清单：哪些规则要改、哪些步骤可以自动化、要不要新建、合并或撤掉 session agent，SessionHub 和工作台还能怎么改，包括我自己没提到的。
+3. **清单发到群里等我定。** 不会自己改。我回编号（比如「做 1、3、4」），同意的升级一次做完。
+4. **下个月先核对上个月的升级**：哪些有用，哪些要改或撤回。
 
 ## 怎么统一管理
 
@@ -125,6 +147,26 @@ Everything runs on your own computer unless you choose the cloud options.
 - **每个 session agent 有自己的记忆**：`rules.md`（现行规则）和 `corrections.md`（我的原话，只追加不删）。
 - **一份名录**：所有 session agent 和定时任务，各做什么、规则放在哪。
 - **一份记录**：发生的一切最后都进工作台，任何会话都能接着另一个会话的进度做。
+
+## 用这套体系的一天
+
+早上：工作台显示今天要做的事。
+![早上](docs/img/day-02-home.png)
+
+白天：在 SessionHub 里一句话派活。
+![派活](docs/img/day-02-assign.png)
+
+有任务要你处理：变红，顶部计数。
+![等你回复](docs/img/day-04-waiting.png)
+
+会话要权限：在同一个窗口里批准。
+![批准](docs/img/day-10-approve.png)
+
+晚上：你回答每天的提问，就变成当天的记录。
+![晚间记录](docs/img/day-08-report.png)
+
+周五：周总结发到群里。
+![周总结](docs/img/day-10b-scheduled.png)
 
 ## 开始使用
 
