@@ -108,8 +108,8 @@ Everything runs on your own computer unless you choose the cloud options.
 我每天怎么用 AI 工作：一个地方派活，一个地方记录，一份交给 AI 的知识库管理方法让一切越用越好。
 
 这个仓库介绍整套体系。两个主要部分各有自己的仓库：
-- <strong>SessionHub</strong>：Claude Code 会话的群聊，活在这里干。
-- <strong>AI 工作台</strong>：由 AI 维护的工作类别、项目、任务和成长看板，记录和跟进在这里。
+- <strong>[SessionHub](https://github.com/ShiyuFan0820/sessionhub#zh)</strong>：Claude Code 会话的群聊，活在这里干。
+- <strong>[AI 工作台](https://github.com/ShiyuFan0820/ai-workbench#zh)</strong>：由 AI 维护的工作类别、项目、任务和成长看板，记录和跟进在这里。
 
 ![各部分怎么连起来](docs/img/zh/connections.png)
 
@@ -130,8 +130,8 @@ Everything runs on your own computer unless you choose the cloud options.
 
 | 部分 | 负责什么 | 在哪 |
 |---|---|---|
-| SessionHub | 派活、看进度、回复和批准 | SessionHub 仓库 |
-| AI 工作台 | 记录、提醒跟进、写报告 | AI 工作台仓库 |
+| SessionHub | 派活、看进度、回复和批准 | [SessionHub 仓库](https://github.com/ShiyuFan0820/sessionhub#zh) |
+| AI 工作台 | 记录、提醒跟进、写报告 | [AI 工作台仓库](https://github.com/ShiyuFan0820/ai-workbench#zh) |
 | 知识库管理方法 | 一份交给你自己的 AI 的交接文档，告诉它怎么建、怎么管理你的知识库：共用手册、名录、每个 session agent 从你的纠正里学到的规则 | 本仓库 `HANDOVER.md` |
 
 另外还有 AI 助手里<strong>自己运行的定时任务</strong>：早间提醒、晚间记录、周复盘、月复盘，以及<strong>每月自我迭代总结</strong>：整个团队自己提出可以怎么优化、怎么升级。
