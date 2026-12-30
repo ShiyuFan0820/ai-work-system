@@ -111,7 +111,7 @@ Everything runs on your own computer unless you choose the cloud options.
 - **SessionHub**：Claude Code 会话的群聊，活在这里干。
 - **AI 工作台**：由 AI 维护的工作类别、项目、任务和成长看板，记录和跟进在这里。
 
-![各部分怎么连起来](docs/img/connections.png)
+![各部分怎么连起来](docs/img/zh/connections.png)
 
 ## 开始之前
 
@@ -171,22 +171,22 @@ Everything runs on your own computer unless you choose the cloud options.
 ## 用这套体系的一天
 
 早上：工作台显示今天要做的事。
-![早上](docs/img/day-02-home.png)
+![早上](docs/img/zh/day-02-home.png)
 
 白天：在 SessionHub 里一句话派活。
-![派活](docs/img/day-02-assign.png)
+![派活](docs/img/zh/day-02-assign.png)
 
 有任务要你处理：变红，顶部计数。
-![等你回复](docs/img/day-04-waiting.png)
+![等你回复](docs/img/zh/day-04-waiting.png)
 
 会话要权限：在同一个窗口里批准。
-![批准](docs/img/day-10-approve.png)
+![批准](docs/img/zh/day-10-approve.png)
 
 晚上：你回答每天的提问，就变成当天的记录。
-![晚间记录](docs/img/day-08-report.png)
+![晚间记录](docs/img/zh/day-08-report.png)
 
 周五：周总结发到群里。
-![周总结](docs/img/day-10b-scheduled.png)
+![周总结](docs/img/zh/day-10b-scheduled.png)
 
 ## 开始使用
 
