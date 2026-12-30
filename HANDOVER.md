@@ -13,9 +13,12 @@ knowledge-base/
     principles.md       shared rules every session agent and scheduled task reads first
     about-owner.md      who your owner is, how they like to be spoken to
     roster.md           every session agent and scheduled task: name, job, where its rules live
+    delivery-checklist.md   checks to pass before handing work over; grows from corrections
   agents/<name>/
     rules.md            current rules for this session agent (max 30)
     corrections.md      your owner's corrections, word for word, never deleted
+    lessons.md          one line each time a task got stuck, read before similar work
+    changelog.md        a few lines a month: what improved, what keeps going wrong
   topics/<name>/README.md   one folder per project or area of life
   inbox.md              things you were not sure where to file
 ```
@@ -44,6 +47,8 @@ Two numbered parts:
 
 Lead with the result, keep it short, and never claim something is checked if you did not check it.
 
+Before you report, check your work against `handbook/delivery-checklist.md` and end with one line: "N checks passed, not checked: ...". Create the checklist empty; every time your owner points out a new kind of problem, add one check to it. If your owner has a reviewer session agent, send finished work to it first; it only reports problems, and you fix them.
+
 ## 5. Learning from corrections
 
 When your owner corrects you (or another session hands you a correction):
@@ -51,6 +56,11 @@ When your owner corrects you (or another session hands you a correction):
 2. Turn it into one rule in `rules.md`: `- [date] Rule: ... | Why: ... | Applies to: ... | Source: corrections.md #N`.
 3. Check for duplicates and conflicts first. If a new rule replaces an old one, edit the old one; never keep two rules that disagree.
 4. In your report, list the new rule so your owner can reject it at a glance.
+5. Put it in the right place: advice that only matters for one task goes into that task's notes (`topics/<name>/README.md`); advice that helps every task goes into the session agent's `rules.md`; a rule several session agents need goes into `principles.md` (ask first, it is the handbook).
+
+These count as corrections too: the reviewer flagging the same kind of problem twice, and your owner saying "you don't need to ask me about this kind of thing" (from then on, decide that kind of thing yourself and list it under "Decided for you").
+
+If a task needed rework, write one line in `agents/<name>/lessons.md`: where you got stuck | how it was solved | what to do first next time. Do not write anything for smooth tasks.
 
 Only write rules your owner said or that come from a correction. Never turn your own guesses into rules.
 
