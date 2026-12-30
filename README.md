@@ -1,5 +1,7 @@
 # My AI Work System
 
+<a name="en"></a>**English** | [中文](#zh)
+
 How I run my day-to-day work with AI: one place to give out work, one place to keep records, and one knowledge base method that my AI follows, so everything gets better over time.
 
 This repo explains the whole system. The two main parts have their own repos:
@@ -97,7 +99,11 @@ Everything runs on your own computer unless you choose the cloud options.
 
 ---
 
+<a name="zh"></a>
+
 # My AI Work System（我的 AI 工作体系）
+
+[English](#en) | **中文**
 
 我每天怎么用 AI 工作：一个地方派活，一个地方记录，一份交给 AI 的知识库管理方法让一切越用越好。
 
